@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://cnojpprqqyybp"]
+
+[ext_resource type="Script" uid="uid://bmhb8c5publsr" path="res://main.gd" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://bhxbyfb117iyn" path="res://player.tscn" id="2_h2yge"]
+[ext_resource type="PackedScene" uid="uid://ttswimklq74u" path="res://block.tscn" id="3_1bvp3"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_ig7tw")
+
+[node name="Player" parent="." instance=ExtResource("2_h2yge")]
+position = Vector2(412, 518)
+
+[node name="Block" parent="." instance=ExtResource("3_1bvp3")]
+position = Vector2(484, 114)
+
+[connection signal="body_entered" from="Player" to="Player" method="_on_body_entered"]
+[connection signal="body_entered" from="Player" to="Block" method="_on_player_body_entered"]
+[connection signal="body_entered" from="Block" to="Player" method="_on_block_body_entered"]

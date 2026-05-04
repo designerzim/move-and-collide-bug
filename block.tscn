@@ -1,0 +1,13 @@
+[gd_scene load_steps=2 format=3 uid="uid://ttswimklq74u"]
+
+[ext_resource type="Script" uid="uid://dh0iorlumaito" path="res://block.gd" id="1_im0tn"]
+
+[node name="Block" type="RigidBody2D"]
+collision_mask = 0
+script = ExtResource("1_im0tn")
+
+[node name="Polygon2D" type="Polygon2D" parent="."]
+polygon = PackedVector2Array(16, 0, 40, 0, 40, -24, 16, -24)
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+polygon = PackedVector2Array(16, -24, 40, -24, 40, 0, 16, 0)

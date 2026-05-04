@@ -1,0 +1,12 @@
+[gd_scene load_steps=2 format=3 uid="uid://bhxbyfb117iyn"]
+
+[ext_resource type="Script" uid="uid://b46xm0xxpkwhl" path="res://player.gd" id="1_4flbx"]
+
+[node name="Player" type="Area2D"]
+script = ExtResource("1_4flbx")
+
+[node name="Polygon2D" type="Polygon2D" parent="."]
+polygon = PackedVector2Array(0, -40, 192, -40, 192, -16, 0, -16)
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+polygon = PackedVector2Array(0, -40, 192, -40, 192, -16, 0, -16)
